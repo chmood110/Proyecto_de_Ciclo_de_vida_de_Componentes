@@ -1,0 +1,185 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, sans-serif;
+  background:
+    radial-gradient(circle at top left, #273469 0, transparent 35%),
+    radial-gradient(circle at bottom right, #5b2a86 0, transparent 30%),
+    #070816;
+  color: #f6f7ff;
+}
+
+button {
+  border: none;
+  cursor: pointer;
+  font-weight: 700;
+  border-radius: 999px;
+  padding: 0.9rem 1.3rem;
+  color: #07111f;
+  background: linear-gradient(135deg, #9dfcff, #f6d365);
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
+
+.app {
+  width: min(1100px, 92%);
+  margin: 0 auto;
+  padding: 4rem 0;
+}
+
+.hero {
+  max-width: 760px;
+  margin-bottom: 2.5rem;
+}
+
+.etiqueta {
+  color: #9dfcff;
+  text-transform: uppercase;
+  letter-spacing: 0.18rem;
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.hero h1 {
+  font-size: clamp(2.5rem, 6vw, 5rem);
+  line-height: 0.95;
+  margin: 0.5rem 0 1rem;
+}
+
+.hero p {
+  color: #c9ccef;
+  font-size: 1.05rem;
+}
+
+.panel {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.2rem;
+}
+
+.dato {
+  min-height: 180px;
+  padding: 1.4rem;
+  border-radius: 2rem;
+  background: rgba(255, 255, 255, 0.08);
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.25);
+  backdrop-filter: blur(18px);
+}
+
+.dato.principal {
+  background: linear-gradient(145deg, #9dfcff, #a78bfa);
+  color: #07111f;
+}
+
+.dato span {
+  display: block;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12rem;
+  opacity: 0.75;
+  margin-bottom: 1rem;
+}
+
+.dato strong {
+  display: block;
+  font-size: 2rem;
+  margin-bottom: 0.7rem;
+}
+
+.dato p {
+  color: #d9dcff;
+  margin: 0;
+}
+
+.dato.principal p {
+  color: #07111f;
+}
+
+.barra {
+  height: 10px;
+  background: rgba(255, 255, 255, 0.18);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.progreso {
+  height: 100%;
+  background: linear-gradient(90deg, #9dfcff, #f6d365);
+  transition: width 0.4s ease;
+}
+
+.controles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin: 2rem 0 3rem;
+}
+
+.bitacora h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.vacio {
+  color: #c9ccef;
+}
+
+.lista-planetas {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.planeta {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.2rem;
+  border-radius: 1.6rem;
+  background: rgba(255, 255, 255, 0.07);
+  box-shadow: 0 20px 70px rgba(0, 0, 0, 0.22);
+}
+
+.orbita {
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at 30% 30%, #ffffff, transparent 18%),
+    linear-gradient(135deg, #9dfcff, #a78bfa, #f6d365);
+  flex-shrink: 0;
+}
+
+.planeta h3 {
+  margin: 0 0 0.3rem;
+}
+
+.planeta p {
+  margin: 0;
+  color: #c9ccef;
+}
+
+@media (max-width: 900px) {
+  .panel,
+  .lista-planetas {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 620px) {
+  .panel,
+  .lista-planetas {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: 2.6rem;
+  }
+}
